@@ -26,8 +26,8 @@ Check out [my homepage](https://nagi.fun) for more info!
 
 <!-- blog starts -->
 <table>
+<tr><td valign="top"><a href="https://blog.nagi.fun/re0-self-media">Re:从零开始的自媒体</a><br><sub>Re:从零开始的自媒体 - 2026-10-07</sub></td></tr>
 <tr><td width="180" valign="top"><a href="https://blog.nagi.fun/2026-agents-midyear"><img src="https://blog.nagi.fun/assets/images/posts/2026/2026-agents-midyear/cover.webp" alt="2026 年过半，我是怎么使用 Agent 的？ cover" width="180" /></a></td><td valign="top"><a href="https://blog.nagi.fun/2026-agents-midyear">Halfway Through 2026: How I've Been Using Agents</a><br><sub>2026 年过半，我是怎么使用 Agent 的？ - 2026-07-04</sub></td></tr>
 <tr><td width="180" valign="top"><a href="https://blog.nagi.fun/new-macbook-agent-era"><img src="https://blog.nagi.fun/assets/images/posts/2026/new-macbook-agent-era/cover.webp" alt="在 Agent 时代从 0 配置一台新 MacBook（科研角度） cover" width="180" /></a></td><td valign="top"><a href="https://blog.nagi.fun/new-macbook-agent-era">Setting Up a New MacBook From Scratch in the Age of Agents (A Researcher's Perspective)</a><br><sub>在 Agent 时代从 0 配置一台新 MacBook（科研角度） - 2026-04-18</sub></td></tr>
-<tr><td width="180" valign="top"><a href="https://blog.nagi.fun/role-model"><img src="https://blog.nagi.fun/assets/images/posts/2026/role-model/cover.webp" alt="成为榜样而不是偶像。 cover" width="180" /></a></td><td valign="top"><a href="https://blog.nagi.fun/role-model">Be a Role Model, Not an Idol.</a><br><sub>成为榜样而不是偶像。 - 2026-03-22</sub></td></tr>
 </table>
 <!-- blog ends -->
